@@ -1,4 +1,3 @@
-# tiny-honeypot
 # Tiny Honeypot
 
 A small login honeypot in Python (standard library only). It shows a fake
