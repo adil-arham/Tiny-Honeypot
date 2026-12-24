@@ -34,9 +34,3 @@ python -m unittest discover -s tests -t .
 Run it only on machines and networks you own or have permission to use.
 The log holds IP addresses and whatever people type, including real
 passwords typed by mistake, so keep it private. It is in `.gitignore`.
-
-## Ideas for later
-
-- Log rotation
-- Alerts after repeated attempts from one IP
-- Charts of attempts over time
